@@ -1,3 +1,3 @@
-build: 2026-12-20 v1.4+activity-collapse
-sha256: bf6c84bc1530f22393d1e828f2653a0f6ca9609975eabdc7977c666a73ab35da
-chunks: 61
+build: 2026-12-20 v1.5.2 huawei-fix
+sha256: 373ab15c4a4d6f7323d71b7bbc9bf5aa5fa2ae7fa0dafeccf1ad3d2777fdd67a
+chunks: 66
